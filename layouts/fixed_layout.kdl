@@ -1,0 +1,12 @@
+// This file describes your desired layout: |-
+// A vertical split with a single pane on the left,
+// and a container for your existing panes on the right.
+
+layout {
+    direction "Horizontal"
+    pane
+    pane {
+        // zellij will place your existing panes inside here
+    }
+}
+
