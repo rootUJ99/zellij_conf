@@ -5,10 +5,16 @@ auto_layout true
 pane_frames false
 theme "catppuccin-mocha"
 keybinds clear-defaults=true {
+    normal {
+        unbind "Ctrl q"
+        bind "Ctrl Q" {Quit; }
+    }
     locked {
         bind "Ctrl g" { SwitchToMode "normal"; }
         unbind "Ctrl k"
         unbind "Ctrl i"
+        unbind "Ctrl q"
+        bind "Ctrl Q" {Quit; }
     }
     pane {
         bind "left" { MoveFocus "left"; }
